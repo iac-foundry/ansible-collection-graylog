@@ -1,0 +1,3 @@
+---
+graylog_pipelines_enabled: true
+graylog_pipelines_config: {}             # caller-supplied configuration map

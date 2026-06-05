@@ -1,0 +1,7 @@
+---
+- name: Scaffold convergence placeholder
+  ansible.builtin.debug:
+    msg: "Scaffold for pipelines: apply caller-supplied graylog configuration."
+  when: graylog_pipelines_enabled | bool
+  tags:
+    - pipelines

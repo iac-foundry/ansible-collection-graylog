@@ -1,0 +1,33 @@
+---
+argument_specs:
+  main:
+    short_description: "systemd_server deployment of graylog."
+    options:
+      graylog_server_image:
+        type: str
+        required: true
+        description: Image or package reference (caller-supplied; no org default).
+      graylog_server_http_port:
+        type: int
+        default: 8080
+        description: HTTP port.
+      graylog_server_https_port:
+        type: int
+        default: 8443
+        description: HTTPS port (used when TLS material is supplied).
+      graylog_server_data_dir:
+        type: str
+        default: "/var/lib/graylog"
+        description: Persistent data directory.
+      graylog_server_tls_cert:
+        type: str
+        default: ""
+        description: PEM certificate; when set with the key, TLS is enabled automatically.
+      graylog_server_tls_key:
+        type: str
+        default: ""
+        description: PEM private key paired with graylog_server_tls_cert.
+      graylog_server_admin_secret:
+        type: str
+        default: ""
+        description: Caller-supplied admin secret; never retrieved by this role.

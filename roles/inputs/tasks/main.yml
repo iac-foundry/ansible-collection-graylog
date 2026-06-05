@@ -1,0 +1,7 @@
+---
+- name: Scaffold convergence placeholder
+  ansible.builtin.debug:
+    msg: "Scaffold for inputs: apply caller-supplied graylog configuration."
+  when: graylog_inputs_enabled | bool
+  tags:
+    - inputs

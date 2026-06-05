@@ -1,0 +1,20 @@
+---
+namespace: blueprints
+name: graylog
+version: 0.1.0
+readme: README.md
+authors:
+  - Platform Engineering
+description: "Reusable, org-agnostic Graylog building blocks (no hidden dependencies)."
+license:
+  - MIT
+tags:
+  - monitoring
+  - blueprints
+  - graylog
+repository: https://github.com/iac-foundry/ansible-collection-graylog
+dependencies: {}
+build_ignore:
+  - .github
+  - "*.tar.gz"
+  - extensions

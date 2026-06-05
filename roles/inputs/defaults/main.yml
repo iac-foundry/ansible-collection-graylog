@@ -1,0 +1,3 @@
+---
+graylog_inputs_enabled: true
+graylog_inputs_config: {}             # caller-supplied configuration map

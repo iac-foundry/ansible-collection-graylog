@@ -1,0 +1,13 @@
+---
+argument_specs:
+  main:
+    short_description: "inputs capability for graylog."
+    options:
+      graylog_inputs_enabled:
+        type: bool
+        default: true
+        description: Whether this capability is applied.
+      graylog_inputs_config:
+        type: dict
+        default: {}
+        description: Caller-supplied configuration map.
